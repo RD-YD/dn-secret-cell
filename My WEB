@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DN Secret Cell — iPhone Store India</title>
+  <meta name="description" content="DN Secret Cell — iPhone 11 to iPhone 15 all models available in India. One-click WhatsApp order." />
+  <style>
+    :root{
+      --bg:#070707;
+      --text:#f5f5f5;
+      --muted:#bdbdbd;
+      --yellow:#ffd400;
+      --yellow2:#ffb800;
+      --border:rgba(255,255,255,.08);
+      --shadow:0 18px 40px rgba(0,0,0,.45);
+      --radius:18px;
+      --max:1180px;
+      --good:#2bd576;
+      --ok:#ffd400;
+      --low:#ff5d5d;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(255,212,0,.18), transparent 60%),
+        radial-gradient(900px 600px at 90% 0%, rgba(255,184,0,.12), transparent 55%),
+        linear-gradient(180deg, var(--bg), #000);
+      min-height:100vh;
+    }
+    a{color:inherit;text-decoration:none}
+
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px}
+
+    .nav{
+      position:sticky; top:14px; z-index:50;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 14px;
+      background:rgba(15,15,15,.75);
+      backdrop-filter: blur(10px);
+      border:1px solid var(--border);
+      border-radius:999px;
+      box-shadow: var(--shadow);
+      gap:10px;
+    }
+    .brand{display:flex; align-items:center; gap:10px; min-width: 220px}
+    .logo{
+      width:40px;height:40px;border-radius:14px;
+      display:grid; place-items:center;
+      background: linear-gradient(135deg, rgba(255,212,0,.95), rgba(255,184,0,.85));
+      color:#0b0b0b;
+      font-weight:900;
+      letter-spacing:.5px;
+      box-shadow:0 12px 28px rgba(255,212,0,.18);
+      border:1px solid rgba(0,0,0,.25);
+      flex:0 0 auto;
+    }
+    .brandText{line-height:1.05}
+    .brandText b{display:block; font-size:15px}
+    .brandText span{display:block; font-size:12px; color:var(--muted)}
+    .links{
+      display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+      justify-content:flex-end; flex:1;
+    }
+    .links a{
+      padding:10px 12px;
+      border-radius:999px;
+      color:var(--muted);
+      border:1px solid transparent;
+      white-space:nowrap;
+    }
+    .links a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:11px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,212,0,.28);
+      background: rgba(255,212,0,.12);
+      color:var(--text);
+      cursor:pointer;
+      font-weight:900;
+      white-space:nowrap;
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .btn.dark{
+      border-color: var(--border);
+      background: rgba(255,255,255,.06);
+      font-weight:850;
+    }
+
+    .hero{
+      padding:58px 0 18px;
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr; padding-top:36px}
+      .nav{top:10px}
+      .brand{min-width: unset}
+    }
+    .card{
+      background:rgba(15,15,15,.72);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .hero h1{
+      margin:10px 0 10px;
+      font-size: clamp(34px, 4vw, 54px);
+      line-height:1.05;
+    }
+    .lead{color:var(--muted); font-size:16.5px; line-height:1.7; margin: 0 0 16px}
+    .pill{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,212,0,.22);
+      background: rgba(255,212,0,.10);
+      color:#ffe37a;
+      font-size:13px;
+    }
+    .dot{
+      width:8px;height:8px;border-radius:50%;
+      background: var(--yellow);
+      box-shadow:0 0 0 6px rgba(255,212,0,.15);
+    }
+
+    .heroRight{display:grid; gap:12px;}
+    .statGrid{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    @media (max-width:520px){ .statGrid{grid-template-columns:1fr} }
+    .mini{
+      background:rgba(20,20,20,.72);
+      border:1px solid var(--border);
+      border-radius: 16px;
+      padding:14px;
+      box-shadow:none;
+    }
+    .mini .k{color:var(--muted); font-size:12px}
+    .mini .v{font-weight:900; margin-top:6px}
+
+    .section{padding:28px 0}
+    .section h2{margin:0 0 8px; font-size:26px}
+    .muted{color:var(--muted)}
+
+    .toolbar{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+      margin:14px 0 12px;
+    }
+    .search{
+      flex:1 1 280px;
+      display:flex; gap:10px; align-items:center;
+      padding:10px 12px;
+      background:rgba(0,0,0,.35);
+      border:1px solid var(--border);
+      border-radius: 14px;
+    }
+    .search input{
+      width:100%;
+      background:transparent;
+      border:0;
+      outline:none;
+      color:var(--text);
+      font-size:14px;
+    }
+    .filters{display:flex; gap:10px; flex-wrap:wrap}
+    select{
+      appearance:none;
+      padding:10px 12px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background:rgba(0,0,0,.35);
+      color:var(--text);
+      outline:none;
+      font-size:14px;
+      cursor:pointer;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:14px;
+    }
+    @media (max-width: 1100px){ .grid{grid-template-columns:repeat(3,1fr)} }
+    @media (max-width: 820px){ .grid{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width: 520px){ .grid{grid-template-columns:1fr} }
+
+    .product{
+      padding:14px;
+      border-radius: 18px;
+      background: rgba(20,20,20,.75);
+      border:1px solid var(--border);
+      box-shadow:none;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      min-height: 250px;
+      position:relative;
+      overflow:hidden;
+    }
+    .product:before{
+      content:"";
+      position:absolute;
+      inset:-2px -2px auto auto;
+      width:180px;
+      height:180px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,212,0,.20), transparent 60%);
+      transform: translate(30px,-30px);
+      pointer-events:none;
+    }
+
+    .topRow{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+    .tag{
+      display:inline-flex;
+      width:fit-content;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,212,0,.20);
+      background: rgba(255,212,0,.10);
+      color:#ffe37a;
+      font-size:12px;
+      font-weight:900;
+    }
+    .cond{
+      display:inline-flex;
+      width:fit-content;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      font-size:12px;
+      font-weight:900;
+    }
+
+    .title{font-weight:900; font-size:16px}
+    .sub{color:var(--muted); font-size:13px; line-height:1.4}
+
+    .battery{
+      margin-top:2px;
+      padding:10px 12px;
+      border:1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.25);
+      border-radius: 14px;
+    }
+    .battery .row{display:flex; justify-content:space-between; align-items:center; gap:10px}
+    .battery .label{color:var(--muted); font-size:12px}
+    .battery .pct{font-weight:900}
+    .bar{
+      margin-top:8px;
+      height:10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.06);
+      overflow:hidden;
+    }
+    .fill{height:100%; width:0%}
+    .good{background: rgba(43,213,118,.8)}
+    .ok{background: rgba(255,212,0,.85)}
+    .low{background: rgba(255,93,93,.85)}
+
+    .price{
+      margin-top:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:10px;
+      padding-top:10px;
+      border-top:1px solid rgba(255,255,255,.06);
+    }
+    .price b{font-size:16px}
+    .buy{
+      padding:9px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,212,0,.28);
+      background: rgba(255,212,0,.12);
+      color:var(--text);
+      font-weight:900;
+      cursor:pointer;
+      white-space:nowrap;
+    }
+    .buy:hover{transform: translateY(-1px)}
+
+    .note{font-size:12px;color:var(--muted);margin-top:10px}
+
+    .two{display:grid; grid-template-columns: 1fr 1fr; gap:14px;}
+    @media (max-width: 980px){ .two{grid-template-columns:1fr} }
+
+    .list{display:grid; gap:10px; margin-top:12px}
+    .check{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:12px;
+      border-radius: 14px;
+      border:1px solid var(--border);
+      background:rgba(0,0,0,.30);
+    }
+    .check span{
+      width:22px;height:22px;border-radius:8px;
+      background: rgba(255,212,0,.14);
+      border:1px solid rgba(255,212,0,.30);
+      display:grid; place-items:center;
+      color:#ffe37a;
+      flex:0 0 auto;
+      margin-top:2px;
+      font-weight:900;
+    }
+
+    footer{
+      text-align:center;
+      padding:34px 0 50px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .small{font-size:12px}
+
+    /* Floating WhatsApp Button */
+    .waFloat{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:9999;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:12px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,212,0,.30);
+      background: rgba(15,15,15,.80);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+      font-weight:950;
+    }
+    .waIcon{
+      width:34px;height:34px;border-radius:12px;
+      display:grid; place-items:center;
+      background: linear-gradient(135deg, rgba(255,212,0,.95), rgba(255,184,0,.85));
+      color:#0b0b0b;
+      font-weight:1000;
+    }
+    .waFloat:hover{transform: translateY(-1px)}
+  </style>
+</head>
+
+<body>
+  <a class="waFloat" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span class="waIcon">WA</span>
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Home">
+        <div class="logo" title="Y&D">Y&amp;D</div>
+        <div class="brandText">
+          <b>DN Secret Cell</b>
+          <span>Siddipet • Jakkapur • iPhone 11–15</span>
+        </div>
+      </a>
+
+      <nav class="links" aria-label="Primary">
+        <a href="#catalog">Catalog</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a class="btn dark" id="callBtn" href="tel:+919597858965">Call</a>
+        <a class="btn" id="navWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="card">
+          <div class="pill"><span class="dot"></span> One-click WhatsApp • Click-to-Call • Battery Health</div>
+          <h1>Buy iPhone 11 to iPhone 15 — All Models</h1>
+          <p class="lead">
+            <b>DN Secret Cell</b> (Y&amp;D) — <b>Siddipet, Jakkapur</b>.
+            Price range: <b>₹25,000 – ₹1,50,000</b>. Choose condition: <b>New / Used / Refurbished</b>.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn" href="#catalog">Browse iPhones</a>
+            <a class="btn dark" id="heroWhatsApp" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <div class="note">Battery health shown is sample. Replace with your real stock values.</div>
+        </div>
+
+        <div class="heroRight">
+          <div class="card">
+            <h3 style="margin:0 0 10px;">Contact Quick</h3>
+            <div class="statGrid">
+              <div class="mini">
+                <div class="k">WhatsApp / Phone</div>
+                <div class="v"><a href="tel:+919597858965">+91 9597858965</a></div>
+              </div>
+              <div class="mini">
+                <div class="k">Email</div>
+                <div class="v"><a href="mailto:info@dn">info@dn</a></div>
+              </div>
+              <div class="mini">
+                <div class="k">Location</div>
+                <div class="v">Siddipet, Jakkapur</div>
+              </div>
+              <div class="mini">
+                <div class="k">Payments</div>
+                <div class="v">UPI / Cash / Bank</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Instant WhatsApp</h3>
+            <p class="muted" style="margin:0 0 12px;">Tap to message us anytime.</p>
+            <a class="btn" id="quickWhatsApp" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="section">
+        <h2>iPhone Catalog</h2>
+        <p class="muted" style="margin:0 0 10px;">Search + filter by Series and Condition.</p>
+
+        <div class="toolbar">
+          <div class="search" role="search">
+            <span class="muted">🔎</span>
+            <input id="q" placeholder="Search: 12 Pro, 14 Plus, 15 Pro Max..." oninput="applyFilters()" />
+          </div>
+          <div class="filters">
+            <select id="series" onchange="applyFilters()">
+              <option value="all">All Series</option>
+              <option value="11">iPhone 11 Series</option>
+              <option value="12">iPhone 12 Series</option>
+              <option value="13">iPhone 13 Series</option>
+              <option value="14">iPhone 14 Series</option>
+              <option value="15">iPhone 15 Series</option>
+            </select>
+
+            <select id="condition" onchange="applyFilters()">
+              <option value="all">All Conditions</option>
+              <option value="New">New</option>
+              <option value="Used">Used</option>
+              <option value="Refurbished">Refurbished</option>
+            </select>
+
+            <select id="sort" onchange="applyFilters()">
+              <option value="featured">Sort: Featured</option>
+              <option value="low">Price: Low → High</option>
+              <option value="high">Price: High → Low</option>
+              <option value="battery">Battery: High → Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="grid" class="grid" aria-live="polite"></div>
+        <div class="note">You can edit condition + battery health per model inside the PRODUCTS list in the code.</div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="two">
+          <div class="card">
+            <h2 style="margin:0 0 10px;">Contact Us</h2>
+
+            <div class="check">
+              <span>💬</span>
+              <div>
+                <div style="font-weight:900;">WhatsApp (One Click)</div>
+                <div class="muted small"><a id="waDirect" href="#" target="_blank" rel="noopener">Chat now on WhatsApp</a></div>
+              </div>
+            </div>
+
+            <div class="check" style="margin-top:10px;">
+              <span>☎</span>
+              <div>
+                <div style="font-weight:900;">Call</div>
+                <div class="muted small"><a href="tel:+919597858965">+91 9597858965</a></div>
+              </div>
+            </div>
+
+            <div class="check" style="margin-top:10px;">
+              <span>✉</span>
+              <div>
+                <div style="font-weight:900;">Email</div>
+                <div class="muted small"><a href="mailto:info@dn">info@dn</a></div>
+              </div>
+            </div>
+
+            <div class="check" style="margin-top:10px;">
+              <span>📍</span>
+              <div>
+                <div style="font-weight:900;">Location</div>
+                <div class="muted small">Siddipet, Jakkapur</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 style="margin:0 0 10px;">Note</h2>
+            <p class="muted" style="margin:0;">
+              This site opens WhatsApp directly using <b>wa.me</b> links.
+              If you want, I can add: product photos, storage options (GB), and a proper “Add to Cart”.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> <b>DN Secret Cell</b>. All rights reserved. <span class="small">Y&amp;D</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // ====== WhatsApp settings ======
+    const WA_NUMBER = "919597858965"; // +91 9597858965
+    const STORE_NAME = "DN Secret Cell (Y&D)";
+    const LOCATION = "Siddipet, Jakkapur";
+
+    function waLink(text){
+      return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+    }
+
+    const generalMsg = `Hi ${STORE_NAME}, I am from ${LOCATION}. I want to enquire about iPhones (11 to 15). Please share available models and prices.`;
+    document.getElementById("navWhatsApp").href = waLink(generalMsg);
+    document.getElementById("heroWhatsApp").href = waLink(generalMsg);
+    document.getElementById("quickWhatsApp").href = waLink(generalMsg);
+    document.getElementById("waDirect").href = waLink(generalMsg);
+    document.getElementById("waFloat").href = waLink(generalMsg);
+
+    // ====== Product data (edit condition + battery here) ======
+    // condition: "New" | "Used" | "Refurbished"
+    // battery: number (0-100) - for New you can set 100
+    const PRODUCTS = [
+      { series:"11", name:"iPhone 11", price:25000, condition:"Used", battery:86, note:"Great value • everyday performance", tag:"Best Value" },
+      { series:"11", name:"iPhone 11 Pro", price:32000, condition:"Used", battery:88, note:"Pro camera • premium build", tag:"Pro" },
+      { series:"11", name:"iPhone 11 Pro Max", price:38000, condition:"Refurbished", battery:92, note:"Big screen • better battery", tag:"Pro Max" },
+
+      { series:"12", name:"iPhone 12 mini", price:29000, condition:"Used", battery:85, note:"Compact • 5G ready", tag:"Mini" },
+      { series:"12", name:"iPhone 12", price:33000, condition:"Used", battery:87, note:"OLED display • strong performance", tag:"Popular" },
+      { series:"12", name:"iPhone 12 Pro", price:42000, condition:"Refurbished", battery:93, note:"Pro camera • LiDAR", tag:"Pro" },
+      { series:"12", name:"iPhone 12 Pro Max", price:49000, condition:"Refurbished", battery:94, note:"Largest 12 • best battery", tag:"Pro Max" },
+
+      { series:"13", name:"iPhone 13 mini", price:36000, condition:"Used", battery:89, note:"Small size • powerful chip", tag:"Mini" },
+      { series:"13", name:"iPhone 13", price:43000, condition:"Used", battery:90, note:"Excellent battery • great camera", tag:"Top Pick" },
+      { series:"13", name:"iPhone 13 Pro", price:62000, condition:"Refurbished", battery:95, note:"120Hz display • pro camera", tag:"Pro" },
+      { series:"13", name:"iPhone 13 Pro Max", price:72000, condition:"Refurbished", battery:96, note:"Big 120Hz • best battery", tag:"Pro Max" },
+
+      { series:"14", name:"iPhone 14", price:52000, condition:"New", battery:100, note:"Solid upgrade • clean photos", tag:"Popular" },
+      { series:"14", name:"iPhone 14 Plus", price:59000, condition:"New", battery:100, note:"Big display • long battery", tag:"Plus" },
+      { series:"14", name:"iPhone 14 Pro", price:88000, condition:"New", battery:100, note:"Dynamic Island • pro camera", tag:"Pro" },
+      { series:"14", name:"iPhone 14 Pro Max", price:99000, condition:"New", battery:100, note:"Big Pro • premium performance", tag:"Pro Max" },
+
+      { series:"15", name:"iPhone 15", price:73000, condition:"New", battery:100, note:"New design • strong camera", tag:"Latest" },
+      { series:"15", name:"iPhone 15 Plus", price:82000, condition:"New", battery:100, note:"Big screen • strong battery", tag:"Latest" },
+      { series:"15", name:"iPhone 15 Pro", price:124000, condition:"New", battery:100, note:"Pro power • premium build", tag:"Pro" },
+      { series:"15", name:"iPhone 15 Pro Max", price:149000, condition:"New", battery:100, note:"Top-end • best of 15", tag:"Pro Max" },
+    ];
+
+    const grid = document.getElementById("grid");
+    const q = document.getElementById("q");
+    const seriesSel = document.getElementById("series");
+    const condSel = document.getElementById("condition");
+    const sortSel = document.getElementById("sort");
+
+    function formatINR(n){
+      return "₹" + n.toLocaleString("en-IN");
+    }
+
+    function batteryClass(pct){
+      if(pct >= 90) return "good";
+      if(pct >= 80) return "ok";
+      return "low";
+    }
+
+    function render(list){
+      grid.innerHTML = "";
+      if(!list.length){
+        grid.innerHTML = `<div class="card" style="grid-column:1/-1">
+          <b>No results.</b><div class="muted small" style="margin-top:6px">Try another search or choose different filters.</div>
+        </div>`;
+        return;
+      }
+
+      for(const p of list){
+        const el = document.createElement("div");
+        el.className = "product";
+
+        const battCls = batteryClass(p.battery);
+        const msg = `Hi ${STORE_NAME}, I am from ${LOCATION}. I want to buy: ${p.name} (${p.condition}). Starting price: ${formatINR(p.price)}. Battery health: ${p.battery}%. Please share storage options, warranty, and final price.`;
+
+        el.innerHTML = `
+          <div class="topRow">
+            <div class="tag">iPhone ${p.series} • ${p.tag}</div>
+            <div class="cond">${p.condition}</div>
+          </div>
+
+          <div class="title">${p.name}</div>
+          <div class="sub">${p.note}</div>
+
+          <div class="battery">
+            <div class="row">
+              <div class="label">Battery Health</div>
+              <div class="pct">${p.battery}%</div>
+            </div>
+            <div class="bar"><div class="fill ${battCls}" style="width:${p.battery}%"></div></div>
+          </div>
+
+          <div class="price">
+            <div>
+              <div class="muted small">Starting from</div>
+              <b>${formatINR(p.price)}</b>
+            </div>
+            <a class="buy" target="_blank" rel="noopener" href="${waLink(msg)}">WhatsApp</a>
+          </div>
+        `;
+
+        grid.appendChild(el);
+      }
+    }
+
+    function applyFilters(){
+      const query = (q.value || "").toLowerCase().trim();
+      const series = seriesSel.value;
+      const cond = condSel.value;
+
+      let list = PRODUCTS.filter(p => {
+        const okSeries = (series === "all") ? true : p.series === series;
+        const okCond = (cond === "all") ? true : p.condition === cond;
+        const okQuery = !query ? true : (
+          p.name.toLowerCase().includes(query) ||
+          p.tag.toLowerCase().includes(query) ||
+          p.condition.toLowerCase().includes(query)
+        );
+        return okSeries && okCond && okQuery;
+      });
+
+      const sort = sortSel.value;
+      if(sort === "low") list.sort((a,b)=>a.price-b.price);
+      if(sort === "high") list.sort((a,b)=>b.price-a.price);
+      if(sort === "battery") list.sort((a,b)=>b.battery-a.battery);
+
+      render(list);
+    }
+
+    applyFilters();
+  </script>
+</body>
+</html>
